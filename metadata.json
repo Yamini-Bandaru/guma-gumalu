@@ -1,0 +1,8 @@
+{
+  "name": "Guma Gumalu Authentic Restaurant",
+  "description": "Authentic Andhra, South Indian, Biryani, and Seafood restaurant in Nellore with online pickup pre-ordering, WhatsApp ordering, loyalty rewards, and restaurant management portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
